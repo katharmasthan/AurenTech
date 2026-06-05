@@ -1,0 +1,6 @@
+{
+  "name": "Auren Tech",
+  "description": "An elite creative design & cognitive engineering agency crafting beautiful, 3D interactive, and next-generation software products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
